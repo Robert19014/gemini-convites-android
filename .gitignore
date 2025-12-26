@@ -1,0 +1,47 @@
+# Gradle files
+.gradle/
+build/
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log/OS Files
+*.log
+.DS_Store
+
+# Android Studio generated files and folders
+.idea/
+.classpath
+.c9/
+*.class
+*.dex
+*.ear
+*.iml
+*.iws
+*.jar
+*.jtds
+*.ktx
+*.lock
+*.odex
+*.so
+*.swp
+*.swo
+*~
+.externalNativeBuild
+.cxx/
+*.keystore
+!debug.keystore
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services (json key files)
+google-services.json
+
+# Android Profiling
+*.trace
